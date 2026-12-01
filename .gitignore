@@ -6,3 +6,6 @@ __pycache__/
 .pytest_cache/
 dist/
 *.zip
+.cursor/skills/verify-cost-advisor/artifacts/
+.cursor/skills/verify-anomaly-invariants/artifacts/
+.cursor/skills/verify-cost-advisor/fixtures/spike_billing.csv

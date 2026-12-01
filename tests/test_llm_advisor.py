@@ -51,7 +51,7 @@ class TestGenerateRecommendation:
         assert result == expected
         mock_client.chat.completions.create.assert_called_once()
         call_kwargs = mock_client.chat.completions.create.call_args[1]
-        assert call_kwargs["model"] == "gpt-4o"
+        assert call_kwargs["model"] == "gpt-4.1"
         assert "EC2" in call_kwargs["messages"][0]["content"]
 
     def test_prompt_contains_anomaly_values(self):
